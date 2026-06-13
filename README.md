@@ -1,2 +1,22 @@
-# Stock-Market-Analysis
-Interactive Stock Market Analysis Dashboard built using Power BI for trend analysis, KPI tracking, and performance visualization.
+# Stock Market Analysis Dashboard
+
+## Project Overview
+
+This project analyzes stock market data using Power BI and presents key insights through an interactive dashboard.
+
+## Tools Used
+
+* Power BI
+* Data Visualization
+* Dashboard Design
+
+## Key Features
+
+* Stock performance analysis
+* Trend visualization
+* Interactive dashboard
+* KPI monitoring
+
+## Dashboard Preview
+
+![Dashboard Overview](Screenshots/dashboard_overview.png)

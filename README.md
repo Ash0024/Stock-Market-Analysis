@@ -27,4 +27,4 @@ This project analyzes stock performance across multiple tickers to surface volat
 Built the full data model, all DAX measures, and all visuals on the dashboard.
 
 ## Dashboard Preview
-![Dashboard Overview](https://github.com/Ash0024/Stock-Market-Analysis/raw/main/Screenshots/dashboard_overview.png)
+![Dashboard Overview](https://github.com/Ash0024/Stock-Market-Analysis/raw/main/Screenshots/Stock%20Market%20Dashboard.png)

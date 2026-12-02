@@ -2,20 +2,32 @@
 
 ## Project Overview
 
-This project analyzes stock performance across multiple tickers to look at volatility, valuation, dividend, and buy/sell signal trends. It is an interactive Power BI dashboard with year and ticker filtering.
+This project analyzes stock performance across five tickers to surface volatility, valuation, dividend, and buy/sell signal trends. It is built as an interactive Power BI dashboard with year and ticker-level filtering.
 
-**Project type:** Team project, completed during my Data Analyst internship at Ai Variant (Nov 2025 – May 2026)
+**Period:** Completed during my Data Analyst internship at Aivariant (Nov 2025 – May 2026)
+
+## Dataset
+
+- Synthetic stock dataset with **50,000 rows** across **five tickers** and **20 columns**.
+- Fields include ticker, price, volume, beta, dividend, P/E ratio, market cap, 52-week range, RSI (14-day) and MACD.
 
 ## Tools Used
 
-- Power BI
+| Tool        | Used for                                                                 |
+| ----------- | ------------------------------------------------------------------------ |
+| Power Query | Data cleaning: setting data types on 20 columns and correcting one value |
+| DAX         | Measures and a calculated column for the BUY signal                      |
+| Power BI    | Data model and interactive dashboard                                     |
 
-## Process
+## My Process
 
-1. Imported and cleaned the stock data (ticker, price, volume, beta, dividend, P/E ratio, market cap, and 52-week range)
-2. Designed 7 dashboard visuals as a team: an average daily volume KPI card, a volatility scatter chart, a dividend treemap, a P/E comparison chart, a market cap ranking, a 52-week range chart, and a buy/sell signal breakdown
-3. Added Year and Ticker slicers so the whole dashboard filters interactively
-4. Presented the findings to the project guide
+1. **Data preparation:** Cleaned the dataset in Power Query by setting data types on all 20 columns and correcting one value.
+2. **Data modeling:** Loaded the cleaned data into Power BI and modeled it for analysis.
+3. **DAX measures:** Wrote measures for average daily volume, beta, dividend, P/E ratio, market cap, and 52-week high/low.
+4. **BUY signal:** Added a calculated column that flags a record as **BUY** when **RSI (14-day) ≤ 45** and **MACD > 0**. The rule flagged **9,400 of 50,000 records (18.8%)**.
+5. **Dashboard:** Designed 7 visuals and added Year and Ticker slicers so the whole dashboard filters interactively.
+
+> The BUY rule is a simple screening filter built on two indicators. It has not been back-tested and is not a trading recommendation.
 
 ## Key Features
 
@@ -30,10 +42,15 @@ This project analyzes stock performance across multiple tickers to look at volat
 
 ## My Contribution
 
-- Cleaned and formatted the stock dataset for analysis
-- Designed key dashboard visuals, including the buy vs. sell signal chart
-- Presented the dashboard findings to the project guide
+Built the full data model, all DAX measures, and all visuals on the dashboard.
 
 ## Dashboard Preview
 
 [![Dashboard Overview](https://github.com/Ash0024/Stock-Market-Analysis/raw/main/Screenshots/Stock%20Market%20Dashboard.png)](https://github.com/Ash0024/Stock-Market-Analysis/raw/main/Screenshots/Stock%20Market%20Dashboard.png)
+
+## Repository Structure
+
+```
+Power BI/       Power BI dashboard file
+Screenshots/    Dashboard image
+```
